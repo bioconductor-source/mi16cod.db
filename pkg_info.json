@@ -1,0 +1,8 @@
+{
+  "filename": "mi16cod.db_3.4.0.tar.gz",
+  "maintainer": "Diego Diez <diego10ruiz@gmail.com>",
+  "package": "mi16cod.db",
+  "source_ver": "src/contrib/mi16cod.db_3.4.0.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/mi16cod.db_3.4.0.tar.gz",
+  "version": "3.4.0"
+}
